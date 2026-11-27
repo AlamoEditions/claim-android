@@ -2,8 +2,8 @@
   "schema": 1,
   "channel": "prototype",
   "packageName": "com.claim.firstpath",
-  "versionCode": 63,
-  "versionName": "0.2.43",
+  "versionCode": 77,
+  "versionName": "0.2.57",
   "minSdk": 25,
   "abis": [
     "arm64-v8a",
@@ -12,14 +12,14 @@
   "signerSha256": "6db2ca6526500413204b6e23fc0bb7d06b9ee1bfc768dd2fdc54fc43c66dc5c3",
   "requiresGles": "3.0",
   "arCoreRequired": false,
-  "apkUrl": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.43/Claim-Android.apk",
-  "apkBytes": 106990316,
-  "apkSha256": "55a3a7f91a7041fca83c397136eff2bb0fc70c0f97a6f728da6788b03ee540ca",
-  "notesUrl": "https://github.com/AlamoEditions/claim-android/releases/tag/v0.2.43",
+  "apkUrl": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.57/Claim-Android.apk",
+  "apkBytes": 112214032,
+  "apkSha256": "64fd0519bbdb09b1c361c311538f5245221f7203d89f0f1dc19d099e46150583",
+  "notesUrl": "https://github.com/AlamoEditions/claim-android/releases/tag/v0.2.57",
   "pageUrl": "https://alamoeditions.github.io/claim-android/",
-  "builtAtUtc": "2026-11-21T06:51:28.841514+00:00",
-  "preparedAtUtc": "2026-11-21T07:12:18.557533+00:00",
+  "builtAtUtc": "2026-11-27T18:14:01.645842+00:00",
+  "preparedAtUtc": "2026-11-27T18:22:27.430718+00:00",
   "physicalValidation": "UNKNOWN",
-  "releaseTitle": "Claim 0.2.43 · Retours vocaux et placement des photos",
-  "releaseNotes": "Retours vocaux : reprise plus claire et vérification de chaque envoi privé.\nPlacement : lueur discrète puis filet fin ; ajustements de profondeur et de lumière.\nDeux extraits synthétiques vérifiés sur le serveur. Essai sur téléphone à venir."
+  "releaseTitle": "Claim 0.2.57 · Attrape le logo avant de poser ta photo",
+  "releaseNotes": "Après « + Poser un Claim », choisis ta photo et vise le logo pour l’attraper.\nUne flèche te guide vers la prochaine cible pendant que Claim repère la pièce.\nTu peux toucher « Passer » à tout moment pour poser ta photo."
 }
