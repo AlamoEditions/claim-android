@@ -62,13 +62,13 @@ def retire_own_draft(published_id):
     former = {name: sha for name, sha in HASHES.items() if name != IPA}
     former.update({"latest.json": "2c83b775e9d57314076bada92c3244a448d67685c0a3cb23dbee8d65b9a35acf",
                    "SHA256SUMS.txt": "a12601f73bab97e56ee48e22c4f8d97dae3a37c20cebb8fe7a5c42a7c9eb58a5"})
-    marker = "untagged-5451512f842a5bb62d38"
+    marker = "https://github.com/AlamoEditions/claim-android/releases/tag/untagged-5451512f842a5bb62d38"
     for candidate in api("releases?per_page=100"):
-        if candidate["id"] == published_id or candidate["tag_name"] != marker or not candidate["draft"]:
+        if candidate["id"] != 469406433 or candidate["id"] == published_id or not candidate["draft"]:
             continue
         fresh = api(f"releases/{candidate['id']}")
         state = assets(candidate["id"])
-        if (fresh["draft"] and fresh["tag_name"] == marker and set(state) == set(former)
+        if (fresh["draft"] and fresh["tag_name"] == TAG and fresh["html_url"] == marker and set(state) == set(former)
                 and all(a["digest"] == "sha256:" + former[n] for n,a in state.items())):
             subprocess.run(["gh", "api", "--method", "DELETE", f"{API}/releases/{candidate['id']}"], check=True)
             print("Retired own intermediate unpublished draft", candidate["id"], flush=True)
