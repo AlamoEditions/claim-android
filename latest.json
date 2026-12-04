@@ -2,8 +2,8 @@
   "schema": 1,
   "channel": "prototype",
   "packageName": "com.claim.firstpath",
-  "versionCode": 79,
-  "versionName": "0.2.59",
+  "versionCode": 80,
+  "versionName": "0.2.60",
   "minSdk": 25,
   "abis": [
     "arm64-v8a",
@@ -12,14 +12,14 @@
   "signerSha256": "6db2ca6526500413204b6e23fc0bb7d06b9ee1bfc768dd2fdc54fc43c66dc5c3",
   "requiresGles": "3.0",
   "arCoreRequired": false,
-  "apkUrl": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.59/Claim-Android.apk",
-  "apkBytes": 112226016,
-  "apkSha256": "c1555c497ab98368981c978a81163817e9ea11926b947fa4e4919c3632101266",
-  "notesUrl": "https://github.com/AlamoEditions/claim-android/releases/tag/v0.2.59",
+  "apkUrl": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.60/Claim-Android.apk",
+  "apkBytes": 112239464,
+  "apkSha256": "ab20b52f3e256982cd861b14c9540e9e684e18b32d7d7d17fe7ad854a2ecb406",
+  "notesUrl": "https://github.com/AlamoEditions/claim-android/releases/tag/v0.2.60",
   "pageUrl": "https://alamoeditions.github.io/claim-android/",
-  "builtAtUtc": "2026-12-04T15:57:42.932060+00:00",
-  "preparedAtUtc": "2026-12-04T16:18:29.166615+00:00",
+  "builtAtUtc": "2026-12-04T16:28:30.663289+00:00",
+  "preparedAtUtc": "2026-12-04T17:32:52.959756+00:00",
   "physicalValidation": "UNKNOWN",
-  "releaseTitle": "Claim 0.2.59 · Essaie le fil à plomb",
-  "releaseNotes": "Pose une photo et cadre le sol sous elle. Le fil descend jusqu’à un anneau qui indique son aplomb. Déplace la photo, regarde-la de côté puis valide la pose. Dis-nous dans « Avis vocal » si la pointe touche bien le sol."
+  "releaseTitle": "Claim 0.2.60 · Essaie l’ombre portée",
+  "releaseNotes": "Pose une photo près d’un mur, valide, puis essaie près du sol. Si possible, éclaire la scène de côté. Dis-nous dans « Avis vocal » où l’ombre te paraît naturelle et où elle manque."
 }
