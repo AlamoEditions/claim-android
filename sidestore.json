@@ -1,0 +1,36 @@
+{
+  "name": "Claim",
+  "identifier": "com.claim.firstpath.source",
+  "sourceURL": "https://alamoeditions.github.io/claim-android/sidestore.json",
+  "website": "https://alamoeditions.github.io/claim-android/",
+  "iconURL": "https://alamoeditions.github.io/claim-android/claim-iphone.png",
+  "apps": [
+    {
+      "name": "Claim",
+      "bundleIdentifier": "com.claim.firstpath",
+      "developerName": "Claim",
+      "localizedDescription": "Place tes photos en réalité augmentée, ajuste leur taille et retrouve-les dans ton historique.",
+      "iconURL": "https://alamoeditions.github.io/claim-android/claim-iphone.png",
+      "versions": [
+        {
+          "version": "0.2.58",
+          "date": "2026-12-04",
+          "localizedDescription": "Première bêta iPhone. Tu peux placer une photo et envoyer un avis vocal depuis la caméra.",
+          "downloadURL": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.58/Claim-0.2.58-78.ipa",
+          "size": 56287136,
+          "sha256": "084548623d13bd8bf5d751f333dc57066104bac0d556f8272a72cbb73ed96264",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Claim utilise la caméra pour placer et retrouver les photos dans ton environnement.",
+          "NSLocationWhenInUseUsageDescription": "Ta position permet de retrouver les Claims publics autour de toi.",
+          "NSMicrophoneUsageDescription": "Claim utilise le micro lorsque tu choisis d’enregistrer un avis vocal."
+        }
+      }
+    }
+  ],
+  "news": []
+}

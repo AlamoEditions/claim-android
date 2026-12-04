@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="referrer" content="no-referrer">
-  <title>Installer Claim</title>
+  <title>Installer Claim sur iPhone et Android</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="app.js"></script>
 </head>
@@ -17,16 +17,51 @@
     <p class="eyebrow">LE MONDE EST À TOI</p>
     <h1>Ta photo.<br>Dans le monde réel.</h1>
     <p class="lead">Place une photo autour de toi.<br>Explore Claim, simplement.</p>
-    <div class="download glass">
-      <p class="version">Claim 0.2.58 <span>· Android · 112,2 Mo</span></p>
-      <a id="download" class="button primary" href="https://github.com/AlamoEditions/claim-android/releases/download/v0.2.58/Claim-Android.apk">Installer ou mettre à jour <span aria-hidden="true">↓</span></a>
-      <p class="quiet">Sans câble. Sans mode débogage.<br>Android te demande de confirmer l’installation.</p>
+    <div class="platforms">
+      <section id="iphone" class="download glass" aria-labelledby="iphone-title">
+        <h2 id="iphone-title">iPhone</h2>
+        <p class="version" id="iphone-version">Claim 0.2.58 · 56,3 Mo</p>
+        <a class="button primary" href="#installer-iphone">Installer avec SideStore</a>
+        <p class="quiet">Un compte Apple gratuit et un ordinateur pour la première installation.</p>
+      </section>
+      <section id="android" class="download glass" aria-labelledby="android-title">
+        <h2 id="android-title">Android</h2>
+        <p class="version">Claim 0.2.58 · 112,2 Mo</p>
+        <a id="download" class="button primary" href="https://github.com/AlamoEditions/claim-android/releases/download/v0.2.58/Claim-Android.apk">Télécharger l’APK</a>
+        <p class="quiet">Ouvre le fichier, puis confirme l’installation ou la mise à jour sur ton téléphone.</p>
+      </section>
     </div>
+  </section>
+  <section id="installer-iphone" class="steps iphone-steps" aria-labelledby="iphone-steps-title">
+    <h2 id="iphone-steps-title">Installer sur iPhone</h2>
+    <ol>
+      <li><span class="number" aria-hidden="true">1</span><div>
+        <strong>Prépare SideStore une fois</strong>
+        <p>Branche ton iPhone à un ordinateur. Suis le guide avec ton compte Apple gratuit et choisis « Install SideStore (Stable) ».</p>
+        <a class="text-link" href="https://docs.sidestore.io/docs/installation/prerequisites.html">Guide officiel de SideStore</a>
+      </div></li>
+      <li><span class="number" aria-hidden="true">2</span><div>
+        <strong>Ajoute Claim à SideStore</strong>
+        <p>Sur ton iPhone, connecte-toi au Wi-Fi et active LocalDevVPN. Reviens sur cette page, ouvre le lien ci-dessous et confirme l’ajout de la source dans SideStore.</p>
+        <a id="add-source" class="button primary" href="sidestore://source?url=https%3A%2F%2Falamoeditions.github.io%2Fclaim-android%2Fsidestore.json">Ajouter la source Claim</a>
+      </div></li>
+      <li><span class="number" aria-hidden="true">3</span><div>
+        <strong>Installe Claim</strong>
+        <p>Dans SideStore, ouvre la fiche Claim et touche « Get » ou « Installer ». Les prochaines versions seront proposées dans « My Apps ». Garde Claim installé pour le mettre à jour.</p>
+      </div></li>
+    </ol>
+    <p class="renewal">Avec un compte Apple gratuit, touche « Refresh All » dans « My Apps » avant la fin des 7 jours, en Wi-Fi avec LocalDevVPN actif. Cela renouvelle Claim et SideStore, même si aucune nouvelle version n’est sortie.</p>
+    <details><summary>Si le bouton n’ouvre pas SideStore</summary><div class="details-body">
+      <p>Dans SideStore, ouvre « Sources », touche « + » et colle cette adresse.</p>
+      <p><a id="source-url" class="text-link" href="sidestore.json">https://alamoeditions.github.io/claim-android/sidestore.json</a></p>
+      <p>Tu peux aussi enregistrer l’IPA dans Fichiers et l’importer depuis « My Apps » avec « + ».</p>
+      <a id="iphone-file" class="text-link" href="https://github.com/AlamoEditions/claim-android/releases/download/v0.2.58/Claim-0.2.58-78.ipa">Télécharger l’IPA de Claim 0.2.58</a>
+    </div></details>
   </section>
   <section class="release-summary glass" aria-labelledby="release-summary-title"><h2 id="release-summary-title">Claim 0.2.58 · Donne ton avis vocal</h2><p>Touche « Avis vocal » dans la caméra pour enregistrer ta note, la réécouter puis choisir « Envoyer mon avis privé ».
 Sur le Honor, essaie une courte phrase et garde le code du reçu pour que l’équipe puisse confirmer l’envoi.</p></section>
   <section class="steps" aria-labelledby="steps-title">
-    <h2 id="steps-title">La première fois</h2>
+    <h2 id="steps-title">Installer sur Android</h2>
     <ol>
       <li><span class="number" aria-hidden="true">1</span><div><strong>Télécharge Claim</strong><p>Ouvre le fichier téléchargé depuis ton navigateur ou « Téléchargements ».</p></div></li>
       <li><span class="number" aria-hidden="true">2</span><div><strong>Confirme avec Android</strong><p>Si demandé, autorise l’installation depuis ce navigateur, puis touche « Installer ». Tu peux retirer cette autorisation ensuite.</p></div></li>
@@ -34,13 +69,18 @@ Sur le Honor, essaie une courte phrase et garde le code du reçu pour que l’é
     </ol>
   </section>
   <section class="update glass" aria-labelledby="update-title">
-    <div class="icon" aria-hidden="true">↻</div><div><h2 id="update-title">Déjà installé ?</h2><p>Utilise le même bouton, puis confirme « Mettre à jour » dans Android. <strong>Garde l’ancienne app installée</strong> : la mise à jour est conçue pour conserver tes photos et tes données.</p><p class="quiet">Si Android refuse, conserve l’app et son message d’erreur. Ne la désinstalle pas pour contourner le problème.</p><a class="text-link" href="https://github.com/AlamoEditions/claim-android/releases/tag/v0.2.58">Voir les nouveautés de cette version →</a></div>
+    <div class="icon" aria-hidden="true">↻</div><div><h2 id="update-title">Mettre à jour sur Android</h2><p>Télécharge l’APK, puis confirme « Mettre à jour » dans Android. <strong>Garde l’ancienne app installée</strong> pour conserver tes photos et tes données. Si Android refuse, conserve l’app et son message d’erreur.</p><a class="text-link" href="https://github.com/AlamoEditions/claim-android/releases/tag/v0.2.58">Voir les nouveautés de cette version</a></div>
   </section>
   <section class="share" aria-labelledby="share-title">
     <div><h2 id="share-title">Un lien, à garder.</h2><p>Envoie cette page à la personne qui veut essayer Claim. Elle donnera accès aux prochaines versions aussi.</p><button id="share" class="button secondary" type="button" data-url="https://alamoeditions.github.io/claim-android/">Partager le lien</button><p id="share-status" role="status" class="quiet"></p><a id="share-link" class="text-link" href="https://alamoeditions.github.io/claim-android/">https://alamoeditions.github.io/claim-android/</a></div>
     <img class="qr" src="claim-qr.svg" width="160" height="160" alt="QR code vers la page permanente de téléchargement de Claim">
   </section>
-  <details><summary>Compatibilité et informations utiles</summary><div class="details-body"><p>Ce fichier est destiné aux téléphones <strong>Android compatibles</strong>, notamment sous Android 9 et versions plus récentes. Le minimum logiciel de cet APK est Android 7.1, avec processeur ARM et graphismes OpenGL ES 3.0. L’installation et la qualité des fonctions AR sont deux choses différentes : Claim choisit les fonctions disponibles après son diagnostic.</p><p>Le comportement n’a pas été vérifié sur tous les modèles. Cette version est un prototype : la stabilité, l’occlusion, le retour au même lieu et le partage continuent d’être testés. L’APK Android ne fonctionne pas sur iPhone.</p><p>Cette page ne contient ni suivi publicitaire ni accès à tes photos. GitHub héberge le téléchargement et peut conserver des journaux techniques de connexion. Tes photos ne sont pas publiées par une installation ou une mise à jour.</p><p class="hash">Empreinte du fichier (SHA-256)<br><code>e03b408aff678f3ec71a7d2fbad53ce24ecaab7a2ec7bac36dd4b792931f17b5</code></p></div></details>
+  <details><summary>Compatibilité et informations utiles</summary><div class="details-body">
+    <p><strong>iPhone.</strong> L’IPA 0.2.58 demande iOS 15 ou ultérieur. Cette version permet de poser une photo pendant la session. Le retour au même emplacement après réouverture et le partage d’un même emplacement avec Android restent en développement.</p>
+    <p><strong>Android.</strong> Le minimum logiciel de l’APK est Android 7.1, avec processeur ARM et graphismes OpenGL ES 3.0. Claim choisit les fonctions de réalité augmentée disponibles après son diagnostic. La stabilité, l’occlusion, le retour au même lieu et le partage continuent d’être testés.</p>
+    <p>Cette page ne contient ni suivi publicitaire ni accès à tes photos. GitHub héberge les téléchargements et peut conserver des journaux techniques de connexion. Tes photos ne sont pas publiées par une installation ou une mise à jour.</p>
+    <p class="hash">Empreinte de l’APK Android (SHA-256)<br><code>e03b408aff678f3ec71a7d2fbad53ce24ecaab7a2ec7bac36dd4b792931f17b5</code></p>
+  </div></details>
   <footer>CLAIM · The world is yours<br><span>Un prototype en construction, avec toi.</span></footer>
 </main>
 </body>
