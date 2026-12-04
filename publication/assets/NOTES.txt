@@ -1,0 +1,8 @@
+Claim 0.2.60 · L’ombre portée
+
+Pose une photo près d’un mur, valide, puis essaie près du sol. Si possible, éclaire la scène de côté. Dis-nous dans « Avis vocal » où l’ombre te paraît naturelle et où elle manque.
+
+Après validation, Claim utilise les surfaces détectées et la direction de lumière disponible. Quand seule la lumière ambiante est connue, l’ombre de contact reste discrète.
+
+Installation et mises à jour Android et iPhone
+https://alamoeditions.github.io/claim-android/
