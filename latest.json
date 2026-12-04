@@ -2,8 +2,8 @@
   "schema": 1,
   "channel": "prototype",
   "packageName": "com.claim.firstpath",
-  "versionCode": 78,
-  "versionName": "0.2.58",
+  "versionCode": 79,
+  "versionName": "0.2.59",
   "minSdk": 25,
   "abis": [
     "arm64-v8a",
@@ -12,14 +12,14 @@
   "signerSha256": "6db2ca6526500413204b6e23fc0bb7d06b9ee1bfc768dd2fdc54fc43c66dc5c3",
   "requiresGles": "3.0",
   "arCoreRequired": false,
-  "apkUrl": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.58/Claim-Android.apk",
-  "apkBytes": 112213588,
-  "apkSha256": "e03b408aff678f3ec71a7d2fbad53ce24ecaab7a2ec7bac36dd4b792931f17b5",
-  "notesUrl": "https://github.com/AlamoEditions/claim-android/releases/tag/v0.2.58",
+  "apkUrl": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.59/Claim-Android.apk",
+  "apkBytes": 112226016,
+  "apkSha256": "c1555c497ab98368981c978a81163817e9ea11926b947fa4e4919c3632101266",
+  "notesUrl": "https://github.com/AlamoEditions/claim-android/releases/tag/v0.2.59",
   "pageUrl": "https://alamoeditions.github.io/claim-android/",
-  "builtAtUtc": "2026-12-04T06:09:39.589256+00:00",
-  "preparedAtUtc": "2026-12-04T06:22:16.587382+00:00",
+  "builtAtUtc": "2026-12-04T15:57:42.932060+00:00",
+  "preparedAtUtc": "2026-12-04T16:18:29.166615+00:00",
   "physicalValidation": "UNKNOWN",
-  "releaseTitle": "Claim 0.2.58 · Donne ton avis vocal",
-  "releaseNotes": "Touche « Avis vocal » dans la caméra pour enregistrer ta note, la réécouter puis choisir « Envoyer mon avis privé ».\nSur le Honor, essaie une courte phrase et garde le code du reçu pour que l’équipe puisse confirmer l’envoi."
+  "releaseTitle": "Claim 0.2.59 · Essaie le fil à plomb",
+  "releaseNotes": "Pose une photo et cadre le sol sous elle. Le fil descend jusqu’à un anneau qui indique son aplomb. Déplace la photo, regarde-la de côté puis valide la pose. Dis-nous dans « Avis vocal » si la pointe touche bien le sol."
 }
