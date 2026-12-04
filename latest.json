@@ -2,8 +2,8 @@
   "schema": 1,
   "channel": "prototype",
   "packageName": "com.claim.firstpath",
-  "versionCode": 77,
-  "versionName": "0.2.57",
+  "versionCode": 78,
+  "versionName": "0.2.58",
   "minSdk": 25,
   "abis": [
     "arm64-v8a",
@@ -12,14 +12,14 @@
   "signerSha256": "6db2ca6526500413204b6e23fc0bb7d06b9ee1bfc768dd2fdc54fc43c66dc5c3",
   "requiresGles": "3.0",
   "arCoreRequired": false,
-  "apkUrl": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.57/Claim-Android.apk",
-  "apkBytes": 112214032,
-  "apkSha256": "64fd0519bbdb09b1c361c311538f5245221f7203d89f0f1dc19d099e46150583",
-  "notesUrl": "https://github.com/AlamoEditions/claim-android/releases/tag/v0.2.57",
+  "apkUrl": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.58/Claim-Android.apk",
+  "apkBytes": 112213588,
+  "apkSha256": "e03b408aff678f3ec71a7d2fbad53ce24ecaab7a2ec7bac36dd4b792931f17b5",
+  "notesUrl": "https://github.com/AlamoEditions/claim-android/releases/tag/v0.2.58",
   "pageUrl": "https://alamoeditions.github.io/claim-android/",
-  "builtAtUtc": "2026-11-27T18:14:01.645842+00:00",
-  "preparedAtUtc": "2026-11-27T18:22:27.430718+00:00",
+  "builtAtUtc": "2026-12-04T06:09:39.589256+00:00",
+  "preparedAtUtc": "2026-12-04T06:22:16.587382+00:00",
   "physicalValidation": "UNKNOWN",
-  "releaseTitle": "Claim 0.2.57 · Attrape le logo avant de poser ta photo",
-  "releaseNotes": "Après « + Poser un Claim », choisis ta photo et vise le logo pour l’attraper.\nUne flèche te guide vers la prochaine cible pendant que Claim repère la pièce.\nTu peux toucher « Passer » à tout moment pour poser ta photo."
+  "releaseTitle": "Claim 0.2.58 · Donne ton avis vocal",
+  "releaseNotes": "Touche « Avis vocal » dans la caméra pour enregistrer ta note, la réécouter puis choisir « Envoyer mon avis privé ».\nSur le Honor, essaie une courte phrase et garde le code du reçu pour que l’équipe puisse confirmer l’envoi."
 }
