@@ -1,0 +1,21 @@
+name: Publier Claim 0.2.59
+on:
+  push:
+    branches: [publier-0.2.59-79]
+permissions:
+  contents: write
+concurrency:
+  group: publier-claim-0259
+  cancel-in-progress: false
+jobs:
+  publication:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Relire les six fichiers et publier le brouillon
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 publication/finaliser.py
