@@ -13,6 +13,15 @@
       "iconURL": "https://alamoeditions.github.io/claim-android/claim-iphone.png",
       "versions": [
         {
+          "version": "0.2.61",
+          "date": "2026-12-04",
+          "localizedDescription": "Suis les doigts pour déplacer, agrandir et tourner la photo. Garde le sol en vue. Le fil à plomb reste-t-il visible jusqu’au sol quand tu la déplaces ? Dis-le dans « Avis vocal ».",
+          "downloadURL": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.61/Claim-0.2.61-81.ipa",
+          "size": 55571008,
+          "sha256": "b03ccb965c70476cf6404a6dfdae2605447be96441fd4c1bd3af947726390438",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.2.60",
           "date": "2026-12-04",
           "localizedDescription": "Pose une photo près d’un mur, valide, puis essaie près du sol. Si possible, éclaire la scène de côté. Dis-nous dans « Avis vocal » où l’ombre te paraît naturelle et où elle manque.",
@@ -51,6 +60,15 @@
     }
   ],
   "news": [
+    {
+      "title": "Claim 0.2.61 · Essaie les gestes de pose",
+      "identifier": "claim-gestes-0261",
+      "caption": "Suis les doigts pour déplacer, agrandir et tourner la photo. Garde le sol en vue. Le fil à plomb reste-t-il visible jusqu’au sol quand tu la déplaces ? Dis-le dans « Avis vocal ».",
+      "date": "2026-12-04",
+      "notify": true,
+      "appID": "com.claim.firstpath",
+      "url": "https://alamoeditions.github.io/claim-android/"
+    },
     {
       "title": "Claim 0.2.60 · Essaie l’ombre portée",
       "identifier": "claim-ombre-0260",
