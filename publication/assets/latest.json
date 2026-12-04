@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "channel": "prototype",
+  "packageName": "com.claim.firstpath",
+  "versionCode": 81,
+  "versionName": "0.2.61",
+  "minSdk": 25,
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ],
+  "signerSha256": "6db2ca6526500413204b6e23fc0bb7d06b9ee1bfc768dd2fdc54fc43c66dc5c3",
+  "requiresGles": "3.0",
+  "arCoreRequired": false,
+  "apkUrl": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.61/Claim-Android.apk",
+  "apkBytes": 112240880,
+  "apkSha256": "fdead9459f3b60eea97393afeb2a3aa14a3c2927efe18241add752f390a3f6d3",
+  "notesUrl": "https://github.com/AlamoEditions/claim-android/releases/tag/v0.2.61",
+  "pageUrl": "https://alamoeditions.github.io/claim-android/",
+  "builtAtUtc": "2026-12-04T17:46:03.468616+00:00",
+  "preparedAtUtc": "2026-12-04T18:16:00.213873+00:00",
+  "physicalValidation": "UNKNOWN",
+  "releaseTitle": "Claim 0.2.61 · Essaie les gestes de pose",
+  "releaseNotes": "Suis les doigts pour déplacer, agrandir et tourner la photo. Garde le sol en vue. Le fil à plomb reste-t-il visible jusqu’au sol quand tu la déplaces ? Dis-le dans « Avis vocal »."
+}

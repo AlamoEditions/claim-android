@@ -1,0 +1,8 @@
+Claim 0.2.61 · Les gestes de pose
+
+Suis les doigts pour déplacer, agrandir et tourner la photo. Garde le sol en vue. Le fil à plomb reste-t-il visible jusqu’au sol quand tu la déplaces ? Dis-le dans « Avis vocal ».
+
+Les animations montrent quand déplacer, redimensionner ou tourner la photo. Touche « Incliner » pour voir comment l’incliner d’un doigt. L’aide s’efface pendant la manipulation. Le cercle horizontal et le fil à plomb restent les repères de pose.
+
+Installation et mises à jour Android et iPhone
+https://alamoeditions.github.io/claim-android/

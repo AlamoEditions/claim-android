@@ -1,0 +1,2 @@
+fdead9459f3b60eea97393afeb2a3aa14a3c2927efe18241add752f390a3f6d3  Claim-Android.apk
+ad75766d83f88d6ae16cafeee8a113baf4d44c93609b70a4e1ba6b80b4a2fcad  latest.json
