@@ -1,0 +1,8 @@
+Claim 0.2.62 · La photo change avec la lumière
+
+La photo et son bord s’assombrissent dans la pénombre et prennent une teinte plus chaude lorsque le téléphone mesure ce changement de lumière.
+
+Essai de 3 minutes. Placez une photo contenant du blanc à côté d’une feuille blanche, dans le même plan. Tamisez la lumière, comparez les deux blancs puis fermez et rouvrez Claim. Allumez une lampe chaude. Les deux blancs changent-ils ensemble ? Dites-le dans Avis vocal en précisant votre téléphone.
+
+Installation et mises à jour Android et iPhone
+https://alamoeditions.github.io/claim-android/

@@ -1,0 +1,26 @@
+{
+  "Claim-Android.apk": {
+    "sha256": "6f02979216d9e730dbe456ab2bc4d251d8c900ecbeb815c1dde490927692464a",
+    "size": 112261044
+  },
+  "latest.json": {
+    "sha256": "d79be1b88c732e2a0a74677fc80fa546c4042e8ee4e7da7d8103af7edd8ea309",
+    "size": 1141
+  },
+  "NOTES.txt": {
+    "sha256": "9126aecba0d57a7131aedbd0bd4be051ef10a3d5e7670b8db7f5f35bd8b1092f",
+    "size": 615
+  },
+  "README.txt": {
+    "sha256": "9a66587213ec99d970f071645e2eff6fa33a83b3482bde15736b07615af2ec1d",
+    "size": 711
+  },
+  "SHA256SUMS.txt": {
+    "sha256": "db1eafacc452fdd8caeb321121d01410f18254ccb7f3b316e9b678c2b156ef40",
+    "size": 164
+  },
+  "Claim-0.2.62-82.ipa": {
+    "sha256": "81ce02b26769232f290baa47c2ddfb445e053f9141aef9da1a98ae0050b716a4",
+    "size": 55574714
+  }
+}
