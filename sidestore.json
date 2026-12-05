@@ -13,6 +13,15 @@
       "iconURL": "https://alamoeditions.github.io/claim-android/claim-iphone.png",
       "versions": [
         {
+          "version": "0.2.62",
+          "date": "2026-12-05",
+          "localizedDescription": "Essai de 3 minutes. Placez une photo contenant du blanc à côté d’une feuille blanche, dans le même plan. Tamisez la lumière, comparez les deux blancs puis fermez et rouvrez Claim. Allumez une lampe chaude. Les deux blancs changent-ils ensemble ? Dites-le dans Avis vocal en précisant votre téléphone.",
+          "downloadURL": "https://github.com/AlamoEditions/claim-android/releases/download/v0.2.62/Claim-0.2.62-82.ipa",
+          "size": 55574714,
+          "sha256": "81ce02b26769232f290baa47c2ddfb445e053f9141aef9da1a98ae0050b716a4",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.2.61",
           "date": "2026-12-04",
           "localizedDescription": "Suis les doigts pour déplacer, agrandir et tourner la photo. Garde le sol en vue. Le fil à plomb reste-t-il visible jusqu’au sol quand tu la déplaces ? Dis-le dans « Avis vocal ».",
@@ -60,6 +69,15 @@
     }
   ],
   "news": [
+    {
+      "title": "Claim 0.2.62 · La photo change avec la lumière",
+      "identifier": "claim-atmosphere-0262",
+      "caption": "3 min. Photo et feuille blanche dans le même plan. Tamisez puis rouvrez Claim. Allumez une lampe chaude. Les blancs changent-ils ensemble ? Précisez le téléphone dans Avis vocal.",
+      "date": "2026-12-05",
+      "notify": true,
+      "appID": "com.claim.firstpath",
+      "url": "https://alamoeditions.github.io/claim-android/"
+    },
     {
       "title": "Claim 0.2.61 · Essaie les gestes de pose",
       "identifier": "claim-gestes-0261",
